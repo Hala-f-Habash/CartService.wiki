@@ -13,6 +13,8 @@
 | ![POST](https://img.shields.io/badge/POST-green) | `/carts` | Create a new cart for a customer |
 | ![GET](https://img.shields.io/badge/GET-blue) | `/carts/{cartId}` | Get cart by ID |
 | ![DELETE](https://img.shields.io/badge/DELETE-red) | `/carts/{cartId}` | Hard delete cart (cascades to items and payment) |
+| ![PATCH](https://img.shields.io/badge/PATCH-purple) | `/carts/{cartId}/status` | Update status |
+
 
 ---
 
