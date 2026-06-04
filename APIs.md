@@ -9,7 +9,7 @@
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| ![GET](https://img.shields.io/badge/GET-blue) | `/customers/{id}/carts` | List all carts for a customer |
+| ![GET](https://img.shields.io/badge/GET-blue) | `/customers/{id}/cart` | List all carts for a customer |
 | ![POST](https://img.shields.io/badge/POST-green) | `/carts` | Create a new cart for a customer |
 | ![GET](https://img.shields.io/badge/GET-blue) | `/carts/{cartId}` | Get cart by ID |
 | ![DELETE](https://img.shields.io/badge/DELETE-red) | `/carts/{cartId}` | Hard delete cart (cascades to items and payment) |
