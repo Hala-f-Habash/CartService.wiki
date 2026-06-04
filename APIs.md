@@ -130,6 +130,31 @@
   "message": "Cart and associated data deleted successfully"
 }
 ```
+
+### PATCH `/carts/{cartId}/status`
+
+> Updates the status of a cart (e.g., for marking as abandoned, processing, or completed before deletion).
+
+**Request Body**
+```json
+{
+  "status": "active"
+}
+```
+
+**Response `200 OK`**
+
+
+**Response `400 Bad Request`**
+```json
+{
+  "error": "Invalid status value",
+  "available": ["active", "abandoned", "processing", "completed"],
+  "requested": "invalid_status",
+  "cartId": 1,
+  "customerId": 1
+}
+```
 </details>
 
 
